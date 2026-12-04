@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="МастерПечатей.РФ — изготовление печатей и штампов на Марксистской. Новые печати для ИП и ООО, восстановление по оттиску, самовывоз и доставка.">
+  <title>МастерПечатей.РФ — печати и штампы в Москве</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="catalog.js" defer></script>
+  <script src="order.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#order">Перейти к оформлению</a>
+  <header class="site-header frame">
+    <a class="brand" href="#top" aria-label="МастерПечатей.РФ, на главную">
+      <span class="brand-mark" aria-hidden="true"><i></i></span>
+      <span>МастерПечатей<span class="brand-zone">.РФ</span></span>
+    </a>
+    <nav aria-label="Основное меню">
+      <a href="#order">Услуги</a>
+      <a href="#prices">Цены</a>
+      <a href="#delivery">Доставка</a>
+      <a href="#contact">Контакты</a>
+    </nav>
+    <a class="header-action" href="#order">Оформить заявку</a>
+  </header>
+  <main class="frame" id="top">
+    <section class="hero" aria-labelledby="main-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="location-dot" aria-hidden="true"></span> Москва · ул. Марксистская</p>
+        <h1 id="main-title">Печати и штампы <em>на заказ</em></h1>
+        <p class="hero-description">Восстановим печать по оттиску или изготовим новую для ИП и ООО. Согласуем макет перед работой.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#order" data-order="restore">Восстановить по оттиску</a>
+          <a class="button secondary" href="#order" data-order="ip">Выбрать новую печать</a>
+        </div>
+        <p class="hero-note">Срочные заказы по будням до 18:00</p>
+      </div>
+      <div class="hero-art">
+        <div class="hero-products">
+          <img class="hero-automatic" data-hero-photo="automatic" alt="Автоматическая оснастка Trodat 4642">
+          <img class="hero-pocket" data-hero-photo="pocket" alt="Карманная оснастка Trodat 9342 Mouse">
+          <img class="hero-manual" data-hero-photo="manual" alt="Ручная оснастка">
+        </div>
+      </div>
+    </section>
+    <div class="proof" aria-label="О мастерской">
+      <div><strong>10+ лет</strong><span>Изготавливаем печати</span></div>
+      <div><strong>1 год</strong><span>Гарантия на изделия</span></div>
+      <div><strong>1 600+ отзывов</strong><span>О мастерской на Авито</span></div>
+    </div>
+
+    <section class="section order-section" id="order" aria-labelledby="order-title">
+      <div class="section-title">
+        <h2 id="order-title">Оформить заявку</h2>
+        <p>Выберите услугу, добавьте детали и укажите, как с вами связаться.</p>
+      </div>
+      <div class="service-tabs" role="tablist" aria-label="Услуга">
+        <button type="button" role="tab" id="service-restore" aria-controls="order-panel" aria-selected="true" data-service="restore">По оттиску</button>
+        <button type="button" role="tab" id="service-ip" aria-controls="order-panel" aria-selected="false" tabindex="-1" data-service="ip">Для ИП</button>
+        <button type="button" role="tab" id="service-ooo" aria-controls="order-panel" aria-selected="false" tabindex="-1" data-service="ooo">Для ООО</button>
+        <button type="button" role="tab" id="service-stamp" aria-controls="order-panel" aria-selected="false" tabindex="-1" data-service="stamp">Штампы</button>
+        <button type="button" role="tab" id="service-facsimile" aria-controls="order-panel" aria-selected="false" tabindex="-1" data-service="facsimile">Факсимиле</button>
+        <button type="button" role="tab" id="service-doctor" aria-controls="order-panel" aria-selected="false" tabindex="-1" data-service="doctor">Для врача</button>
+      </div>
+      <div class="order-grid" id="order-panel" role="tabpanel" aria-labelledby="service-restore">
+        <form class="order-form glass" id="order-form" novalidate>
+          <ol class="steps" aria-label="Шаги оформления">
+            <li aria-current="step"><b>1</b><span id="step-one-name">Оттиск</span></li>
+            <li><b>2</b><span>Детали</span></li>
+            <li><b>3</b><span>Контакты и выдача</span></li>
+          </ol>
+          <section class="form-step" data-step="1">
+            <h3 id="service-title" tabindex="-1">Восстановление по оттиску</h3>
+            <p class="muted" id="service-description">Пришлите чёткое фото или скан. Мастер оценит сложность и назовёт точную цену.</p>
+            <div id="template-block" hidden>
+              <fieldset>
+                <legend>Выберите макет</legend>
+                <div class="template-controls" id="template-controls" role="group" aria-label="Группа макетов">
+                  <button type="button" data-layout-group="basic" aria-pressed="true">Базовые · 5</button>
+                  <button type="button" data-layout-group="all" aria-pressed="false">Все обычные · 100</button>
+                  <button type="button" data-layout-group="logo" aria-pressed="false">Под логотип · 12</button>
+                </div>
+                <p class="muted tip">В облачной бете показаны демонстрационные изображения макетов.</p>
+                <div id="template-list" class="templates"></div>
+                <button class="button secondary gallery-more" type="button" id="template-more" hidden>Показать ещё</button>
+              </fieldset>
+            </div>
+            <div id="upload-step-one">
+              <div id="upload-box">
+                <label class="upload" for="order-files">
+                  <span class="upload-plus" aria-hidden="true">+</span>
+                  <span><strong>Добавить файлы</strong><small>Можно выбрать сразу несколько фото, сканов или макетов</small></span>
+                </label>
+                <input id="order-files" class="visually-hidden" type="file" accept=".jpg,.jpeg,.png,.pdf,.heic,.heif,.tif,.tiff,.webp,.bmp,.gif,.svg,.eps,.ai,.cdr" multiple aria-describedby="upload-feedback">
+                <p class="field-error" id="upload-feedback" role="status"></p>
+                <ul class="file-list" id="file-list" aria-label="Добавленные файлы"></ul>
+              </div>
+            </div>
+            <div id="restore-options" class="form-fields">
+              <label>Какое изделие восстановить?
+                <select id="restore-type">
+                  <option value="round">Стандартная круглая печать ИП или ООО</option>
+                  <option value="other">Печать другого размера или формы</option>
+                  <option value="stamp">Штамп</option>
+                  <option value="facsimile">Факсимиле</option>
+                </select>
+              </label>
+              <p class="muted tip" id="image-tip">Для обычной круглой печати размеры можно не указывать. Подойдёт фотография прямо сверху или скан листа А4.</p>
+            </div>
+          </section>
+          <section class="form-step" data-step="2" hidden>
+            <h3 tabindex="-1">Детали заказа</h3>
+            <div id="company-fields" class="form-fields" hidden>
+              <label id="company-label"><span>ФИО предпринимателя</span><input id="company-name" autocomplete="off"></label>
+              <div class="split">
+                <label><span id="registration-label">ОГРНИП</span><input id="registration" inputmode="numeric" autocomplete="off"></label>
+                <label>Город для макета<input id="company-city" autocomplete="off"></label>
+              </div>
+              <fieldset>
+                <legend>Оснастка</legend>
+                <div class="choices three">
+                  <label><input type="radio" name="body" value="manual" checked><span>Ручная</span></label>
+                  <label><input type="radio" name="body" value="auto"><span>Автоматическая</span></label>
+                  <label><input type="radio" name="body" value="pocket"><span>Карманная</span></label>
+                </div>
+              </fieldset>
+              <label class="check" id="pad-choice"><input type="checkbox" id="add-pad"> Добавить штемпельную подушку</label>
+              <label class="check"><input type="checkbox" id="add-protection"> Нужны элементы защиты оттиска</label>
+            </div>
+            <div id="stamp-fields" class="form-fields" hidden>
+              <label>Модель оснастки для штампа
+                <select id="stamp-model">
+                  <option value="">Помогите подобрать</option>
+                  <option value="C10">Colop C10</option>
+                  <option value="C20">Colop C20</option>
+                  <option value="C30">Colop C30</option>
+                  <option value="C40">Colop C40</option>
+                  <option value="C50">Colop C50</option>
+                  <option value="C60">Colop C60</option>
+                </select>
+              </label>
+            </div>
+            <div class="product-picker" id="product-picker" hidden>
+              <figure class="selected-product">
+                <img id="product-photo" alt="">
+                <figcaption id="product-name"></figcaption>
+              </figure>
+              <div id="product-options" class="product-options" role="group" aria-label="Цвет оснастки"></div>
+            </div>
+            <div id="upload-step-two"></div>
+            <div class="form-fields order-details">
+              <label>Срок изготовления
+                <select id="urgency">
+                  <option value="normal">К вечеру следующего рабочего дня</option>
+                  <option value="today">К вечеру сегодня, если доступно</option>
+                  <option value="hour">За час, если доступно</option>
+                </select>
+              </label>
+              <p class="muted tip">Срок считаем после оплаты согласованного заказа. Срочные заявки принимаем в будни до 18:00.</p>
+              <label>Пожелания и дополнительные изделия<textarea id="notes" rows="3" placeholder="Например, нужны две печати на разных оснастках"></textarea></label>
+            </div>
+          </section>
+          <section class="form-step" data-step="3" hidden>
+            <h3 tabindex="-1">Контакты и получение</h3>
+            <div class="form-fields">
+              <div class="split">
+                <label>Телефон <span aria-hidden="true">*</span><input id="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" aria-describedby="phone-error" required><span class="field-error phone-error" id="phone-error"></span></label>
+                <label>Email <small>по желанию</small><input id="email" type="email" inputmode="email" autocomplete="email" placeholder="name@example.ru"></label>
+              </div>
+              <label>Как с вами связаться?
+                <select id="channel"><option value="phone">Позвонить</option><option value="telegram">Telegram</option><option value="whatsapp">WhatsApp</option></select>
+              </label>
+              <label id="telegram-field" hidden>Имя пользователя Telegram <span aria-hidden="true">*</span><input id="telegram-name" autocomplete="off" placeholder="@username"></label>
+              <fieldset class="delivery-options">
+                <legend>Как получите заказ?</legend>
+                <div class="choices four">
+                  <label><input type="radio" name="delivery" value="pickup" checked><span>Самовывоз</span></label>
+                  <label><input type="radio" name="delivery" value="courier"><span>Курьер</span></label>
+                  <label><input type="radio" name="delivery" value="ozon"><span>Ozon</span></label>
+                  <label><input type="radio" name="delivery" value="cdek"><span>СДЭК</span></label>
+                </div>
+              </fieldset>
+              <div class="delivery-context" id="delivery-pickup">Москва, ул. Марксистская, д. 20, стр. 8. Будни 10:00–19:00.</div>
+              <div class="form-fields delivery-context" id="delivery-courier" hidden>
+                <label>Адрес доставки <span aria-hidden="true">*</span><input id="courier-address" autocomplete="street-address" placeholder="Город, улица, дом, квартира или офис"></label>
+                <p class="muted tip">Стоимость срочной доставки по Москве — по тарифу курьера.</p>
+              </div>
+              <div class="form-fields delivery-context" id="delivery-point" hidden>
+                <label id="recipient-field" hidden>Фамилия, имя, отчество получателя <span aria-hidden="true">*</span><input id="recipient" autocomplete="name"></label>
+                <label><span id="point-label">Адрес пункта выдачи</span> <span aria-hidden="true">*</span><input id="point-address" autocomplete="off" placeholder="Город, улица и номер дома"></label>
+                <a class="text-link" id="point-map" target="_blank" rel="noopener noreferrer">Найти пункт на карте</a>
+                <p class="muted tip" id="point-tip"></p>
+              </div>
+            </div>
+          </section>
+          <p id="form-error" class="field-error" role="alert"></p>
+          <div class="form-actions">
+            <button type="button" class="button secondary" id="back" hidden>Назад</button>
+            <button type="button" class="button primary" id="next">Продолжить</button>
+            <button type="submit" class="button primary" id="submit-order" hidden>Проверить заявку</button>
+          </div>
+          <p class="preview-notice">Демонстрация формы. Введённые данные и файлы остаются на этой странице.</p>
+        </form>
+        <aside class="summary glass" aria-labelledby="summary-title">
+          <h3 id="summary-title">Ваш заказ</h3>
+          <p class="summary-service" id="summary-service">Восстановление по оттиску</p>
+          <dl id="summary-lines"></dl>
+          <div class="summary-total"><span id="summary-label">Ориентир за изделие</span><strong id="summary-price">от 900 ₽</strong></div>
+          <p class="muted" id="summary-note"></p>
+          <a href="#prices" class="text-link">Что входит в стоимость</a>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section info-grid" id="prices" aria-labelledby="price-title">
+      <div>
+        <h2 id="price-title">Из чего складывается цена</h2>
+        <p>Для стандартной круглой печати ООО 39 мм по оттиску ориентир — 900 ₽ с ручной оснасткой. В него входят отрисовка и изготовление. Окончательная сумма зависит от изображения.</p>
+      </div>
+      <dl class="price-list glass">
+        <div><dt>Микротекст</dt><dd>+200 ₽</dd></div>
+        <div><dt>Отрисовка логотипа</dt><dd>+200–1 000 ₽</dd></div>
+        <div><dt>Защитная сетка</dt><dd>После оценки</dd></div>
+        <div><dt>Автоматическая оснастка и подушка</dt><dd>Отдельно</dd></div>
+      </dl>
+    </section>
+
+    <section class="section" id="delivery" aria-labelledby="delivery-title">
+      <div class="section-title"><h2 id="delivery-title">Доставка и самовывоз</h2><p>Обычный срок изготовления — к вечеру следующего рабочего дня. Сроки доставки считаются отдельно.</p></div>
+      <div class="delivery-grid">
+        <article class="glass"><h3>Самовывоз</h3><p>Марксистская, 20с8<br>Будни 10:00–19:00</p></article>
+        <article class="glass"><h3>Курьер</h3><p>По Москве<br>По тарифу доставки</p></article>
+        <article class="glass"><h3>Ozon · 150 ₽</h3><p>Пункты Москвы и области<br>2–3 дня</p></article>
+        <article class="glass"><h3>СДЭК · 350 ₽</h3><p>Тариф по Москве<br>1–2 дня</p></article>
+      </div>
+      <p class="payment-note">Полная предоплата после согласования заказа. Для юридических лиц выставляем счёт и предоставляем закрывающие документы.</p>
+    </section>
+  </main>
+  <footer class="footer" id="contact">
+    <div class="frame footer-inner">
+      <div><h2>МастерПечатей<span class="brand-zone">.РФ</span></h2><p>Москва, ул. Марксистская, д. 20, стр. 8<br>Будни 10:00–19:00</p></div>
+      <div class="footer-actions">
+        <a class="button secondary" href="https://yandex.ru/maps/?text=Москва%2C%20Марксистская%20улица%2C%2020с8" target="_blank" rel="noopener noreferrer">Открыть на карте</a>
+        <a class="button primary" href="#order">Оформить заявку</a>
+      </div>
+    </div>
+  </footer>
+
+  <dialog id="confirmation" class="confirmation" aria-labelledby="confirmation-title">
+    <div class="confirmation-icon" aria-hidden="true">✓</div>
+    <h2 id="confirmation-title">Форма заполнена</h2>
+    <p id="confirmation-order"></p>
+    <p class="muted">Это предварительный просмотр. В рабочей версии здесь появится номер заявки и сообщение о том, когда с вами свяжется мастер.</p>
+    <form method="dialog"><button class="button primary">Вернуться к заявке</button></form>
+  </dialog>
+  <dialog id="template-dialog" class="template-dialog" aria-labelledby="template-dialog-title">
+    <h2 id="template-dialog-title">Макет</h2>
+    <img id="template-dialog-image" alt="">
+    <div class="form-actions">
+      <form method="dialog"><button class="button secondary">Закрыть</button></form>
+      <button class="button primary" id="confirm-template" type="button">Выбрать макет</button>
+    </div>
+  </dialog>
+</body>
+</html>
